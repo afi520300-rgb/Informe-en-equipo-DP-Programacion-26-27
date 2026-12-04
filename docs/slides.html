@@ -7,12 +7,12 @@
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="site_libs/quarto-html/light-border.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
-  <meta name="generator" content="quarto-1.10.18">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.10.19">
 
-  <meta name="author" content="Pepe Botika, Bufalo Bill y Sitting Bull">
-  <meta name="dcterms.date" content="2026-12-15">
-  <title>Título de mi web – ¿Cuándo se van de casa los jóvenes europeos?</title>
+  <meta name="author" content="Jordi Sanz, Alejandro Giménez, Álvaro Ibañez, y Joan Gironés">
+  <meta name="dcterms.date" content="2026-12-04">
+  <title>Evolución y Análisis Deuda Pública Europea</title>
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
@@ -135,39 +135,21 @@
   <div class="reveal">
     <div class="slides">
 
-<section id="title-slide" data-background-color="#2c3e50" class="quarto-title-block center">
-  <h1 class="title">¿Cuándo se van de casa los jóvenes europeos?</h1>
+<section id="title-slide" data-background-color="#7A1F2B" class="quarto-title-block center">
+  <h1 class="title">Evolución y Análisis Deuda Pública Europea</h1>
 
 <div class="quarto-title-authors">
 <div class="quarto-title-author">
 <div class="quarto-title-author-name">
-Pepe Botika, Bufalo Bill y Sitting Bull
+Jordi Sanz, Alejandro Giménez, Álvaro Ibañez, y Joan Gironés
 </div>
 </div>
 </div>
 
-  <p class="date">2026-12-15</p>
+  <p class="date">2026-12-04</p>
 </section>
-<section id="la-pregunta" class="slide level2">
-<h2>La pregunta</h2>
-<ul>
-<li>¿A qué edad se van de casa los jóvenes en cada país europeo?</li>
-<li>¿Tiene que ver con lo que les cuesta la vivienda?</li>
-</ul>
-<p>Cada <code>##</code> es una slide nueva.</p>
-</section>
-<section id="la-edad-de-emancipación" class="slide level2">
-<h2>La edad de emancipación</h2>
+<section class="slide level2">
 
-<img data-src="slides_files/figure-revealjs/unnamed-chunk-2-1.png" width="960" class="r-stretch"></section>
-<section id="conclusiones" class="slide level2 smaller">
-<h2>Conclusiones</h2>
-<ul>
-<li class="fragment">Los jóvenes españoles se van de casa con 30 años</li>
-<li class="fragment">8 años más tarde que los suecos</li>
-<li class="fragment">Donde se van de casa más tarde, hay menos jóvenes que gasten más del 40 % de su renta en vivienda</li>
-</ul>
-<p>Con <code>{.incremental}</code> los puntos salen de uno en uno.</p>
 
 
 </section>
@@ -386,82 +368,6 @@ Pepe Botika, Bufalo Bill y Sitting Bull
         ]
       });
     </script>
-    
-
-    <script>
-
-      // htmlwidgets need to know to resize themselves when slides are shown/hidden.
-
-      // Fire the "slideenter" event (handled by htmlwidgets.js) when the current
-
-      // slide changes (different for each slide format).
-
-      (function () {
-
-        // dispatch for htmlwidgets
-
-        function fireSlideEnter() {
-
-          const event = window.document.createEvent("Event");
-
-          event.initEvent("slideenter", true, true);
-
-          window.document.dispatchEvent(event);
-
-        }
-
-    
-
-        function fireSlideChanged(previousSlide, currentSlide) {
-
-          fireSlideEnter();
-
-    
-
-          // dispatch for shiny
-
-          if (window.jQuery) {
-
-            if (previousSlide) {
-
-              window.jQuery(previousSlide).trigger("hidden");
-
-            }
-
-            if (currentSlide) {
-
-              window.jQuery(currentSlide).trigger("shown");
-
-            }
-
-          }
-
-        }
-
-    
-
-        // hookup for slidy
-
-        if (window.w3c_slidy) {
-
-          window.w3c_slidy.add_observer(function (slide_num) {
-
-            // slide_num starts at position 1
-
-            fireSlideChanged(null, w3c_slidy.slides[slide_num - 1]);
-
-          });
-
-        }
-
-    
-
-      })();
-
-    </script>
-
-    
-
     <script id="quarto-html-after-body" type="application/javascript">
       window.document.addEventListener("DOMContentLoaded", function (event) {
         const tabsets =  window.document.querySelectorAll(".panel-tabset-tabby")

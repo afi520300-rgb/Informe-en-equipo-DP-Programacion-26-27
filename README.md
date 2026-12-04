@@ -16,6 +16,6 @@ pero al menos tenéis que poner el título del trabajo y vuestros nombres -->
 <!-- CAMBIALO !!! -->
 Los autores del trabajo somos Jordi Sanz (sanzgar8@alumni.uv.es), Alejandro Giménez (agillo@alumni.uv.es), Álvaro Fernández (alferi2@alumni.uv.es) y Joan Gironés (jogibar@alumni.uv.es)
 
-El título del trabajo es "Evolución y Análisis de la Deuda Pública en Europa"
+El título del trabajo es "Evolución y Análisis de la Deuda Pública Europea"
 
 En el trabajo relizamos un análisis temporal de la deuda pública de los paises europeos relacionando dicha variable con la renta y el crecimiento económico.

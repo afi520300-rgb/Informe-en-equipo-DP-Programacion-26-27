@@ -8,38 +8,40 @@ project:
 
 #- BLOQUE 2: has de cambiar algunas cosas (busca CAMBIALO !!!) ----------------
 website:
-  title: "Título de mi web"                                 #- CAMBIALO !!!
+  title: "Evolución y Análisis Deuda Pública Europea"                                 #- CAMBIALO !!!
   navbar:
-    logo: imagenes/nuevo_logo_uv.svg     #- el logo de la UV, a la izquierda de la barra (en blanco: lo hace plantilla.css)
+    background: "#7A1F2B"
+    logo: imagenes/icono deuda bnn.png     #- el logo de la UV, a la izquierda de la barra (en blanco: lo hace plantilla.css)
     left:
       - icon: house-door
         href: index.html            #- index.html (y no .qmd): así sale solo la casita, sin texto
     right:
-      - text: "El trabajo"
+      - text: "Informe"
         href: trabajo.qmd
-      - text: "Slides"              #- para el trabajo INDIVIDUAL: borra estas 3 líneas
+      - text: "Presentación"              #- para el trabajo INDIVIDUAL: borra estas 3 líneas
         href: slides.qmd
         target: _blank
       - icon: github
-        href: "https://github.com/tu-usuario"               #- CAMBIALO !!!
+        href: "https://github.com/jordisnz"               #- CAMBIALO !!!
       - icon: envelope
-        href: "mailto:tu-correo@alumni.uv.es"               #- CAMBIALO !!!
+        href: "sanzgar8@alumni.uv.es"               #- CAMBIALO !!!
   page-footer:
-    left: "© 2026 Pepe Botika, Bufalo Bill y Sitting Bull"  #- CAMBIALO !!! vuestros nombres
+    left: "© 2026 Jordi Sanz, Alejandro Giménez, Álvaro Fernández y Joan Gironés"  #- CAMBIALO !!! vuestros nombres
     center: "Hecho con [Quarto](https://quarto.org)"
     right: "[Web de la asignatura](https://perezp44.github.io/intro-ds-26-27-web/)"
+    background: "#7A1F2B"
   favicon: imagenes/favicon.jpeg  #- el icono de la pestaña del navegador
 
 
 #- BLOQUE 3: el aspecto. Puedes tocarlo, pero no hace falta ------------------
 format:
   html:
-    theme: flatly                 #- {cosmo, lux, minty, journal, sandstone, united, yeti, darkly ...}  https://bootswatch.com
+    theme: zephyr                 #- {cosmo, lux, minty, journal, sandstone, united, yeti, darkly ...}  https://bootswatch.com
     css:
       - assets/plantilla.css      #- ajustes de la plantilla (no hace falta tocarlo)
       - assets/my_estilos.css     #- vuestro CSS (ábrelo, está explicado)
     toc: true
-    toc-title: "En esta página"
+    toc-title: "ÍNDICE"
     code-fold: show               #- {show, true, false}
     code-tools: true
     code-copy: true
@@ -62,4 +64,4 @@ execute:
   echo: true
   message: false
   warning: false
-  #freeze: auto                   #- des-comentar cuando estéis tuneando la web (para que no se ejecute todo cada vez)
+  freeze: auto                   #- des-comentar cuando estéis tuneando la web (para que no se ejecute todo cada vez)
