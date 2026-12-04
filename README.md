@@ -8,14 +8,14 @@ La página web de la asignatura puede verse aquí: <https://perezp44.github.io/i
 
 <!-- CAMBIALO !!! En la línea de abajo HAS de SUSTITUIR "tu-usuario" por tu usuario de Github
 (y si es el trabajo individual, trabajo_BigData_equipo por trabajo_BigData) -->
-La versión final del trabajo puede visualizarse en: <https://tu-usuario.github.io/trabajo_BigData_equipo/>
+La versión final del trabajo puede visualizarse en: <https://github.com/jordisnz/Informe-en-equipo-DP-Programacion-26-27>
 
 <!-- Abajo podéis escribir lo que queráis, igual un resumen del trabajo, o ..., o ...
 pero al menos tenéis que poner el título del trabajo y vuestros nombres -->
 
 <!-- CAMBIALO !!! -->
-Los autores del trabajo somos Robert Allen Zimmerman (roalzixxxxx8888@alumni.uv.es), Ruben Blades (xxxx@alumni.uv.es) y .....
+Los autores del trabajo somos Jordi Sanz (sanzgar8@alumni.uv.es), Alejandro Giménez (agillo@alumni.uv.es), Álvaro Fernández (alferi2@alumni.uv.es) y Joan Gironés (jogibar@alumni.uv.es)
 
-El título del trabajo es .....  
+El título del trabajo es "Evolución y Análisis de la Deuda Pública en Europa"
 
-En el trabajo hacemos .... blah-blah ...
+En el trabajo relizamos un análisis temporal de la deuda pública de los paises europeos relacionando dicha variable con la renta y el crecimiento económico.
