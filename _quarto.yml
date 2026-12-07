@@ -30,7 +30,7 @@ website:
     center: "Hecho con [Quarto](https://quarto.org)"
     right: "[Web de la asignatura](https://perezp44.github.io/intro-ds-26-27-web/)"
     background: "#7A1F2B"
-  favicon: imagenes/favicon.jpeg  #- el icono de la pestaña del navegador
+  #favicon: imagenes/favicon.jpeg  #- el icono de la pestaña del navegador
 
 
 #- BLOQUE 3: el aspecto. Puedes tocarlo, pero no hace falta ------------------

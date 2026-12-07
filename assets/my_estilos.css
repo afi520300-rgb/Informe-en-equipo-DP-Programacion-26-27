@@ -50,9 +50,9 @@ p, ul, ol {
   transition: background-color 0.2s, color 0.2s;
 }
 
-#TOC .nav-link:hover {                /* al pasar el ratón */
-  background-color: #f6e3df;
-  color: #7A1F2B;
+#TOC .nav-link:hover {
+  background-color: #f3d6da !important;   /* rosado claro */
+  color: #7A1F2B !important;              /* burdeos */
 }
 
 #TOC .nav-link.active {               /* el apartado en el que estás */
