@@ -133,6 +133,80 @@ df_tabla2 %>%
               bins = c(0, 30, 60, 90, 120, 150),
               palette = c("darkgreen", "lightgreen", "lightyellow", "orange", "firebrick"))
 
-  
+
+#Intereses de la deuda en % del PIB
+
+df_intereses <- read_csv("./datos/eurostat_intereses.csv")
+
+
+anyo <- df_intereses %>%
+  filter(str_length(geo) == 2, !is.na(valor)) %>%
+  count(year) %>%
+  filter(n >= 20) %>%
+  pull(year) %>%
+  max()
+
+df_int <- df_intereses %>%
+  filter(str_length(geo) == 2, year == anyo, !is.na(valor))
+
+media_ue <- df_intereses %>%
+  filter(geo == "EU27_2020", year == anyo) %>%
+  pull(valor)
+
+valor_es <- df_int %>% filter(geo == "ES") %>% pull(valor)
+
+num <- function(x, dec) format(round(x, dec), nsmall = dec, decimal.mark = ",")   #- números con coma decimal
+
+#- ¿Cuánto paga cada país? -----------------------------------------------
+
+df_int %>%
+  ggplot(aes(x = valor, y = reorder(pais, valor), fill = geo == "ES")) +
+  geom_col(show.legend = FALSE) +
+  geom_vline(xintercept = media_ue, linetype = "dashed") +
+  annotate("text", x = media_ue, y = 2, label = " Media UE", hjust = 0,
+           size = 3.5, color = "grey30") +
+  scale_fill_manual(values = c("grey70", "#7A1F2B")) +
+  scale_x_continuous(labels = scales::label_number(suffix = " %")) +
+  labs(title = "¿Cuánto cuesta la deuda?",
+       subtitle = paste0("Intereses de la deuda pública en % del PIB (", anyo, ")"),
+       caption = "Fuente: Eurostat (gov_10a_main)",
+       x = NULL, y = NULL) +
+  theme_minimal() +
+  theme(plot.title = element_text(face = "bold"))
+
+#- En `r anyo` la UE dedicó de media el `r num(media_ue, 1)` % de su PIB a pagar intereses
+#- (@fig-intereses). España pagó el `r num(valor_es, 1)` %.
+
+#- ¿Cómo ha evolucionado? ------------------------------------------------
+
+df_int_evol <- df_intereses %>%
+  filter(geo %in% c("ES", "IT", "EL", "DE", "EU27_2020"),
+         year >= 2000, !is.na(valor)) %>%
+  mutate(geo = recode(geo, ES = "España", IT = "Italia", EL = "Grecia",
+                      DE = "Alemania", EU27_2020 = "UE"))
+
+df_int_ult <- df_int_evol %>%
+  filter(year == max(year))
+
+df_int_evol %>%
+  ggplot(aes(x = year, y = valor, color = geo)) +
+  annotate("rect", xmin = 2008, xmax = 2013, ymin = -Inf,
+           ymax = Inf, alpha = 0.15, fill = "grey") +
+  annotate("rect", xmin = 2020, xmax = 2023, ymin = -Inf,
+           ymax = Inf, alpha = 0.15, fill = "grey") +
+  geom_line(linewidth = 1) +
+  geom_text(data = df_int_ult, aes(label = geo), hjust = 0,
+            nudge_x = 0.4, size = 3.5) +
+  scale_x_continuous(breaks = seq(2000, 2025, by = 5),
+                     expand = expansion(mult = c(0.02, 0.18))) +
+  scale_y_continuous(labels = scales::label_number(suffix = " %")) +
+  scale_color_manual(values = c("#2c3e50", "#7A1F2B", "#e67e22", "#7f8c8d", "#2980b9")) +
+  labs(title = "El coste de la deuda a lo largo del tiempo",
+       subtitle = "Intereses de la deuda pública en % del PIB",
+       caption = "Zonas grises: crisis financiera y COVID. Fuente: Eurostat (gov_10a_main)",
+       x = NULL, y = NULL, color = NULL) +
+  theme_minimal() +
+  theme(legend.position = "none",
+        plot.title = element_text(face = "bold"))
            
 
